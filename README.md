@@ -2,6 +2,10 @@
 
 # Hack4Hack PS1 — Race-Proof Team Formation Platform
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Hackathon](https://img.shields.io/badge/Hackathon-Team%20Formation-blue?style=flat-square)
+
+
 A team-formation platform for hackathons where **concurrent join/create
 operations can never corrupt state**: a team can never exceed its capacity and
 a user can never end up in the same team twice — even when many requests hit
